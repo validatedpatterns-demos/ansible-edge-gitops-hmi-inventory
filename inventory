@@ -1,6 +1,7 @@
 [kiosk]
 rhel8-kiosk-001.edge-gitops-vms.svc
-rhel8-kiosk-002.edge-gitops-vms.svc
+rhel9-kiosk-001.edge-gitops-vms.svc
+rhel10-kiosk-001.edge-gitops-vms.svc
 
 [all:vars]
 ansible_user=cloud-user
